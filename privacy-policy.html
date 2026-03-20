@@ -3,8 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy | Learn2Unlock - Safety & Learning App Lock</title>
-    <meta name="description" content="Privacy Policy for Learn2Unlock. We are a 100% offline app locker helping kids learn maths and emergency contacts securely.">
+    <title>Learn2Unlock - Privacy Policy</title>
     <style>
         body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; line-height: 1.6; color: #263238; }
         h1 { color: #1A237E; }
@@ -14,62 +13,64 @@
 </head>
 <body>
     <h1>Learn2Unlock Privacy Policy</h1>
-    <p class="updated">Last updated: March 16, 2026</p>
+    <p class="updated">Last updated: March 20, 2026</p>
 
     <h2>Overview</h2>
-    <p>Learn2Unlock ("the App") is a learning-based app lock for children. We are committed to protecting your privacy and your child's privacy. This policy explains what data the App collects and how it is used.</p>
+    <p>Learn2Unlock ("the App") is a learning-based app lock designed for parents to manage children's access to selected apps. We are committed to protecting your privacy and your child's privacy. This policy explains what information the App stores locally on your device, what limited information may be processed by third-party services, and how Android permissions such as Accessibility Service are used.</p>
 
-    <h2>Data Collection</h2>
-    <p><strong>Learn2Unlock does not collect, store, or transmit any personal data to external servers.</strong></p>
-    <p>All data is stored locally on your device:</p>
+    <h2>Data Stored on Your Device</h2>
+    <p>Most Learn2Unlock data is stored locally on your device and is used only to provide the App's core functionality.</p>
     <ul>
-        <li>Parent PIN (encrypted via device secure storage)</li>
-        <li>Knowledge questions and answers</li>
-        <li>App lock preferences</li>
-        <li>Unlock attempt history (success/failure counts)</li>
-        <li>Times table settings</li>
-        <li>Emergency Contact Numbers: Any phone numbers entered for memorization drills are stored locally on the device only. They are never shared, uploaded, or transmitted to any external party.</li>
+        <li>Parent PIN (stored using device secure storage where available)</li>
+        <li>Knowledge questions, answers, and challenge settings</li>
+        <li>Locked app selections and temporary unlock timers</li>
+        <li>Unlock attempt history and progress data</li>
+        <li>Times table, grade, and other learning preferences</li>
+        <li>Permission and disclosure preferences, such as Accessibility disclosure consent</li>
     </ul>
 
-    <h2>No Cloud, No Tracking</h2>
-    <p>The App operates 100% offline. It does not use:</p>
+    <h2>Accessibility Service Data Use</h2>
+    <p>On Android, Learn2Unlock may use the AccessibilityService API to detect when a locked app comes to the foreground so that it can immediately show a learning challenge.</p>
     <ul>
-        <li>Analytics or tracking services</li>
-        <li>Advertising SDKs</li>
-        <li>Cloud databases or remote servers</li>
-        <li>User account systems</li>
+        <li>The App monitors <strong>window state changed</strong> events and the <strong>package name</strong> of the app that came to the foreground.</li>
+        <li>This information is used solely to determine whether the opened app is on your locked-app list.</li>
+        <li>The Accessibility Service data is processed locally on your device.</li>
+        <li>Learn2Unlock does <strong>not</strong> use Accessibility Service to read screen content, keystrokes, messages, notifications, passwords, or other personal content from other apps.</li>
+        <li>The App presents an in-app disclosure and requires user consent before directing the user to enable Accessibility Service.</li>
     </ul>
+
+    <h2>No Advertising or Behavioral Tracking</h2>
+    <p>Learn2Unlock does not use advertising SDKs and does not track you or your child for advertising or profiling purposes. The App does not sell personal data.</p>
 
     <h2>Third-Party Services</h2>
-    <p>The App uses the following third-party services solely for in-app purchase functionality:</p>
+    <p>Learn2Unlock uses a small number of third-party services for specific functions such as purchases and crash diagnostics.</p>
     <ul>
-        <li><strong>RevenueCat</strong> — Manages in-app purchase transactions. RevenueCat may process anonymous purchase data. See <a href="https://www.revenuecat.com/privacy">RevenueCat's Privacy Policy</a>.</li>
-        <li><strong>Google Play Billing / Apple App Store</strong> — Processes payments for the optional "Lifetime Pro" purchase. Governed by <a href="https://policies.google.com/privacy">Google's</a> and <a href="https://www.apple.com/legal/privacy/">Apple's</a> respective privacy policies.</li>
+        <li><strong>RevenueCat</strong> — Used to manage optional in-app purchases and restore purchase status. RevenueCat may process anonymous purchase-related data and an anonymous app user identifier generated for billing purposes. See <a href="https://www.revenuecat.com/privacy">RevenueCat's Privacy Policy</a>.</li>
+        <li><strong>Google Play Billing / Apple App Store</strong> — Used to process payments for the optional purchase of Pro features. These purchases are governed by <a href="https://policies.google.com/privacy">Google's</a> and <a href="https://www.apple.com/legal/privacy/">Apple's</a> respective privacy policies.</li>
+        <li><strong>Firebase Crashlytics</strong> — Used to receive crash reports and technical diagnostics when the App encounters errors. This may include technical information such as app version, device model, operating system version, stack traces, and crash context needed to diagnose and fix issues. See <a href="https://firebase.google.com/support/privacy">Firebase's Privacy and Security information</a>.</li>
     </ul>
+
+    <h2>Permissions</h2>
+    <p>The App may request the following permissions or system capabilities on Android, depending on the features you enable:</p>
+    <ul>
+        <li><strong>Accessibility Service</strong> — To detect when a locked app is opened and show a learning challenge immediately.</li>
+        <li><strong>Usage Access</strong> — Used as a fallback method to detect which app is in the foreground on some devices or Android versions.</li>
+        <li><strong>Display Over Other Apps / Overlay</strong> — May be used on supported Android flows related to app-locking behavior.</li>
+        <li><strong>Battery Optimization Exemption</strong> — Helps the lock service continue working reliably in the background.</li>
+        <li><strong>Device Admin (optional)</strong> — If enabled by the parent, helps prevent accidental or unauthorized uninstallation of the App.</li>
+    </ul>
+    <p>These permissions are used only to provide parental control and learning-challenge functionality. They are not used to read personal content from other apps or to transmit monitored app content off the device.</p>
 
     <h2>Children's Privacy</h2>
     <p>Learn2Unlock is designed for use by parents to manage their children's app access. The App does not knowingly collect personal information from children. All configuration is performed by the parent behind a PIN-protected dashboard.</p>
-    <p>"Learn2Unlock is designed to be COPPA-compliant. Because the app operates 100% offline and requires no account registration, we do not collect any Personally Identifiable Information (PII) from children. All configuration is performed by the parent."</p>
-
-    <h2>Permissions</h2>
-    <blockquote>
-        <p>Permissions</p>
-        <p>The App requests the following permissions to function as a parental control tool:</p>
-        <ul>
-            <li>Usage Access / Accessibility Service: To detect when a locked app is brought to the foreground so the challenge screen can be displayed.</li>
-            <li>Display Over Other Apps: To show the "Learn2Unlock" challenge screen (Maths/Safety drill) over the locked app.</li>
-            <li>Run in Background: To ensure the locking mechanism remains active.</li>
-        </ul>
-        <p>Note: These permissions are used strictly for the locking logic. No data from other apps is read, recorded, or transmitted.</p>
-    </blockquote>
 
     <h2>Data Deletion</h2>
-    <p>All data is stored locally. Uninstalling the App permanently deletes all data. No external data needs to be deleted.</p>
+    <p>Most App data is stored locally on your device. Uninstalling the App removes local App data from the device, subject to how your operating system handles app data removal. Data processed by third-party services such as RevenueCat, app stores, or Firebase Crashlytics is governed by those providers' own retention and deletion practices.</p>
 
     <h2>Changes to This Policy</h2>
     <p>We may update this Privacy Policy from time to time. Any changes will be reflected in the "Last updated" date above.</p>
 
     <h2>Contact</h2>
-    <p>If you have questions about this Privacy Policy, contact us at: <a href="mailto:learn2unlockapp@gmail.com">learn2unlockapp@gmail.com</a></p>
+    <p>If you have questions about this Privacy Policy, contact us at: <a href="mailto:learn2unloacapp@gmail.com">learn2unloacapp@gmail.com</a></p>
 </body>
 </html>
